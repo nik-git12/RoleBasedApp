@@ -1,0 +1,33 @@
+﻿<Window x:Class ="RoleBasedApp.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Авторизация" Height="250" Width="400" WindowsStartupLocation="CenterScreen">
+
+    <Grid Margin="20">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+
+        <Label Grid.Row="0" Grid.Column="0" Content="Логин:" Margin="5"/>
+        <TextBox x:Name="txtLogin" Grid.Row="0" Grid.Column="1" Margin="5" MinWidth="200"/>
+
+        <Label Grid.Row="1" Grid.Column="0" Content="Пароль:" Margin="5"/>
+        <TextBox x:Name="txtPassword" Grid.Row="1" Grid.Column="1" Margin="5"/>
+
+        <Button x:Name="btnLogin" Grid.Row="2" Grid.ColumnSpan="2" Content="Войти" Margin="5" Padding="5"
+                Click="LoginButton_Click" HorizontalAlignment="Center" Width="100"/>
+
+        <TextBlock Grid.Row="3" Grid.ColumnSpan="2" Text="Для входа: admin/admin, manager/manager, client/client"
+                   HorizontalAlignment="Center" Margin="10" FontSize="10" Foreground="Gray"/>
+
+    </Grid>
+</Window>
